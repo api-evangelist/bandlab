@@ -86,7 +86,7 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://bandlab.com)
+- [Website](https://www.bandlab.com)
 - [Documentation](https://help.bandlab.com/)
 - [Getting started](https://help.bandlab.com/hc/en-us/articles/115002945153-Getting-Started-with-the-BandLab-Studio)
 - [Support](https://help.bandlab.com/hc/en-us)
